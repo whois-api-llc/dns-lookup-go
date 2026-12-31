@@ -127,6 +127,10 @@ func (service dnsLookupServiceOp) Get(
 		}
 	}
 
+	if respErr := checkResponse(resp.Response); respErr != nil {
+		return nil, resp, respErr
+	}
+
 	return &dnsLookupResp.DNSLookupResponse, resp, nil
 }
 

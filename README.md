@@ -66,7 +66,7 @@ DNS Lookup API lets you get well-structured a domain’s corresponding IP addres
 ```go
 
 // Make request to get all parsed DNS records for the domain name
-dnsLookupResp, resp, err := client.Get(ctx, "whoisxmlapi.com")
+dnsLookupResp, _, err := client.Get(ctx, "whoisxmlapi.com")
 if err != nil {
     log.Fatal(err)
 }
